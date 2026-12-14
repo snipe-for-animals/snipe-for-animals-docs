@@ -1,0 +1,55 @@
+site_name: Snipe for Animals – Documentation FR
+site_url: https://snipe-for-animals.readthedocs.io/
+site_description: Documentation française non officielle de Snipe for Animals – jeu en ligne, démarrage, codes, wiki et statut.
+site_author: Snipe for Animals – documentation de fans
+copyright: Documentation de fans indépendante, sans lien avec Roblox Corporation, Marde Studios ou Endless Pixels.
+docs_dir: docs
+use_directory_urls: true
+theme:
+  name: material
+  language: fr
+  custom_dir: overrides
+  logo: img/logo.png
+  favicon: img/favicon.png
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+nav:
+  - Jouer en ligne: index.md
+  - Démarrage: demarrage.md
+  - Codes: codes.md
+  - Wiki: wiki.md
+  - Espèces et biomes: especes.md
+  - Statut du jeu: statut.md
+extra_css:
+  - css/extra.css
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      title: Sur cette page
+plugins:
+  - search:
+      lang: fr
